@@ -16,7 +16,7 @@ Starting some work
 * Now commit `git commit`
 * . . . Probably some more commits
 * Once you have finished working on the branch, you are now ready to push it to your fork but there is an extra step you should do to keep things tidy and up to date with the latest LibrePilot so there are no merge conflicts. `git fetch upstream` `git rebase --interactive upstream/next` This gives you the chance to also amend/fixup/squash/reword/reorder any commits if you want. Rebasing can initially by daunting but it is an essential git skill so it is worth learning the ins and outs of it. Remember if you get into trouble you can always `git rebase --abort` and ask for help.
-* Now push it to your fork `git push --set-upstream origin LP-XX_branch_name`
+* Now push it to your fork `git push -u origin HEAD`
 * Now you can create a pull request at [the main repository](https://bitbucket.org/librepilot/librepilot)
 
 Reviewing someone's work
